@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "services": "Services",
+    "whyUs": "Why Us",
+    "work": "Work",
+    "about": "About",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "badge": "Professional Digital Presence",
+    "title": "Ready-Made Solutions or Fully Custom—",
+    "titleHighlight": "Your Choice",
+    "description": "Launch fast with templates. Build bespoke with our team. Either way, your website converts.",
+    "browseTemplates": "Browse Ready-Made Templates",
+    "requestCustom": "Request a Custom Solution",
+    "startupsLaunched": "Startups Launched",
+    "averageLaunch": "Average Launch",
+    "ownershipTransfer": "Ownership Transfer"
+  },
+  "templates": {
+    "title": "Ready-Made Templates",
+    "subtitle": "Professional websites ready to launch in minutes",
+    "viewAll": "View All Templates",
+    "buyNow": "Buy Now",
+    "download": "Download",
+    "category": "Category",
+    "price": "Price",
+    "features": "Features",
+    "preview": "Preview"
+  },
+  "customProjects": {
+    "title": "Custom Projects",
+    "subtitle": "Bespoke solutions tailored to your unique needs",
+    "viewCaseStudy": "View Case Study",
+    "client": "Client",
+    "industry": "Industry",
+    "duration": "Duration",
+    "technologies": "Technologies"
+  },
+  "about": {
+    "title": "About Garlic",
+    "subtitle": "Your trusted partner in digital transformation",
+    "description": "We specialize in creating beautiful, functional websites that drive results. Whether you need a quick-start template or a fully custom solution, we've got you covered.",
+    "mission": "Our Mission",
+    "missionText": "To empower businesses with cutting-edge digital solutions that drive growth and success.",
+    "vision": "Our Vision",
+    "visionText": "To be the leading platform for digital presence, combining speed with quality."
+  },
+  "whyUs": {
+    "title": "Why Choose Garlic?",
+    "subtitle": "What sets us apart",
+    "fastDelivery": "Fast Delivery",
+    "fastDeliveryDesc": "Get your website live in days, not months",
+    "quality": "Premium Quality",
+    "qualityDesc": "Professional designs that convert visitors into customers",
+    "support": "24/7 Support",
+    "supportDesc": "We're here whenever you need us",
+    "ownership": "Full Ownership",
+    "ownershipDesc": "100% ownership transfer - it's yours completely"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's discuss your project",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "error": "Failed to send message. Please try again."
+  },
+  "footer": {
+    "company": "Company",
+    "services": "Services",
+    "resources": "Resources",
+    "contact": "Contact",
+    "rights": "All rights reserved"
+  },
+  "detail": {
+    "back": "Back",
+    "overview": "Overview",
+    "specifications": "Specifications",
+    "gallery": "Gallery",
+    "related": "Related Items"
+  }
+}
+
+
